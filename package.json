@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build --base=/project-artist-hub/",
+    "build": "vite build --base=/bc_79_Onix43/",
     "preview": "vite preview"
   },
   "devDependencies": {
